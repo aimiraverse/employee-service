@@ -1,0 +1,25 @@
+### 1. Создать
+POST http://localhost:8080/api/employee
+Content-Type: application/json
+
+{
+  "name": "Asan",
+  "position": "Java Developer",
+  "salary": 1500.0
+}
+
+### 2. Прочитать всех
+GET http://localhost:8080/api/employee
+
+### 3. Изменить запись (подставь свой id)
+PUT http://localhost:8080/api/employee/1
+Content-Type: application/json
+
+{
+  "name": "Asan",
+  "position": "Senior Java Developer",
+  "salary": 2500.0
+}
+
+### 4. Удалить запись (подставь свой id)
+DELETE http://localhost:8080/api/employee/1
