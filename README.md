@@ -22,3 +22,7 @@ Java 17, Spring Boot, Spring Web, Spring Data JPA, PostgreSQL
 
 Пример тела запроса:
 {"name": "Asan", "position": "Java Developer", "salary": 1500.0}
+
+
+## Автор
+Aimira, стажировка по Java
