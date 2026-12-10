@@ -25,4 +25,4 @@ Java 17, Spring Boot, Spring Web, Spring Data JPA, PostgreSQL
 
 
 ## Автор
-Aimira, стажировка по Java
+Проект создан в рамках стажировки по Java.
